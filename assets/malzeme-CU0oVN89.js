@@ -1,4 +1,4 @@
-import{Tt as e,fr as t,g as n,pr as r}from"./three.core-DrUcC0MO.js";import{l as i,o as a,p as o,s}from"./ortak-CW_SmTtg.js";var c=`
+import{Tt as e,fr as t,g as n,pr as r}from"./three.core-DrUcC0MO.js";import{l as i,o as a,p as o,s}from"./ortak-BbLFRe94.js";var c=`
 varying vec3 vYerel, vYerelN; varying vec2 vUst;
 uniform vec4 uKaydir;`,l=`
 #ifdef USE_INSTANCING
