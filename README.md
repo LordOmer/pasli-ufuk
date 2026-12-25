@@ -11,7 +11,7 @@ Bilgisayarda Chrome ya da Edge ile aç; klavye ve fare ya da oyun kolu gerekir. 
 | Tuş | İş |
 |---|---|
 | W A S D · Shift · Space | Yürü ve sür · koş, hızlan · zıpla, motorda boost |
-| E · F | Bin, konuş, selamla, trene atla · sataş |
+| E · F · T | Bin, konuş, selamla, trene atla · sataş · düello teklif et |
 | Sağ tık · Sol tık · R | Nişan · ateş · doldur |
 | X · 1 · 2 | Kılıf · altıpatlar · tüfek |
 | G | Kement (sağ tık çevirir, sol tık fırlatır) |
@@ -31,6 +31,6 @@ Xbox ve PlayStation kolu çalışır: tak, bir düğmeye bas. Ekrandaki yazılar
 | Y · △ | Doldur (basılı tut: kılıf) |
 | LT RT · L2 R2 | Nişan, ateş |
 | LB RB · L1 R1 | Kement, Keskin An |
-| Yön tuşları | ▲ ıslık · ▼ sataş · ◄ altıpatlar · ► tüfek |
+| Yön tuşları | ▲ ıslık · ▼ sataş (basılı tut: düello) · ◄ altıpatlar · ► tüfek |
 
 Dokular: Poly Haven (CC0). Yazı tipi: Saira (OFL 1.1). Konuşmalar yapay zekâ ile seslendirildi.
