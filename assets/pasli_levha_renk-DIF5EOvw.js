@@ -1,0 +1,1 @@
+var e=new URL(`gemi_levhasi_arm-D4GFpwZs.webp`,import.meta.url).href,t=new URL(`pasli_levha_renk-DRR-HEG6.webp`,import.meta.url).href;export{e as n,t};

@@ -1,0 +1,7 @@
+import{L as e,O as t,fr as n,gr as r}from"./three.core-DrUcC0MO.js";var i=new t(1,1);i.type=e,i.name=`yumusakDerinlik`;var a=new r(1,1,{depthBuffer:!0,depthTexture:i});i.clone=()=>i;var o=new n(.1,6e3,0),s=!1,c=()=>({uDerin:{value:i},uDerinK:{value:o}}),l=`
+uniform highp sampler2D uDerin; uniform vec3 uDerinK;
+float yumusakKesit( float pay ) {
+  if ( uDerinK.z < 0.5 ) return 1.0;
+  float d = texelFetch( uDerin, ivec2( gl_FragCoord.xy ), 0 ).r, z = uDerinK.x * uDerinK.y / ( uDerinK.y - d * ( uDerinK.y - uDerinK.x ) );
+  return smoothstep( 0.0, 1.0, ( z - 1.0 / gl_FragCoord.w ) / max( pay, 1e-3 ) );
+}`;function u(e,t,n,r){if(s=r,o.z=0,!r)return;a.setSize(t,n);let i=e.getRenderTarget();e.initRenderTarget(a),e.setRenderTarget(i)}function d(e){e.onBeforeRender=(e,t,n)=>{let r=e.getRenderTarget();if(o.z=0,!s||!r||r.width!==a.width||r.height!==a.height||!r.depthTexture)return;let i=e.properties,c=e.getContext(),l=i.get(r).__webglFramebuffer,u=i.get(a).__webglFramebuffer;if(!l||!u)return;c.bindFramebuffer(c.READ_FRAMEBUFFER,l),c.bindFramebuffer(c.DRAW_FRAMEBUFFER,u),c.blitFramebuffer(0,0,a.width,a.height,0,0,a.width,a.height,c.DEPTH_BUFFER_BIT,c.NEAREST),c.bindFramebuffer(c.FRAMEBUFFER,l);let d=n;o.set(d.near,d.far,1)}}export{c as i,u as n,d as r,l as t};

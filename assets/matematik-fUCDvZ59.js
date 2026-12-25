@@ -1,0 +1,1 @@
+var e=(e,t,n)=>Math.min(n,Math.max(t,e)),t=(e,t,n)=>e+(t-e)*n,n=(t,n,r)=>{let i=e((r-t)/(n-t),0,1);return i*i*(3-2*i)},r=(e,t,n,r)=>t+(e-t)*Math.exp(-n*r),i=e=>(e=(e+Math.PI)%(2*Math.PI),e<0?e+Math.PI:e-Math.PI),a=(e,t,n,r)=>e+i(t-e)*(1-Math.exp(-n*r));export{r as a,e as i,a as n,n as o,t as r,i as t};

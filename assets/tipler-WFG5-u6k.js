@@ -1,0 +1,1 @@
+var e={toprak:`Toprak`,suleyman:`Şerif Süleyman`,yardimci:`Şerif Yardımcısı`,sancar:`Sancar`,riza:`Cılız Rıza`,nuri:`Barut Nuri`,hatice:`Hatice Ana`,bekir:`Bekir Usta`,halil:`Çerçi Halil`,yolcu:`Yolcu`,koruma:`Koruma`,koruma2:`Öbür Koruma`,anons:`İstasyon`,terminal:`Ceza Terminali`,mektup:`Sancar’ın mektubu`};export{e as t};

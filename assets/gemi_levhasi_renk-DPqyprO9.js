@@ -1,0 +1,1 @@
+var e=new URL(`gemi_levhasi_renk-CDUf1AbJ.webp`,import.meta.url).href;export{e as t};

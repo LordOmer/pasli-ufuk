@@ -1,0 +1,1 @@
+var e=new URL(`cuval_bezi_normal-qfhvTzol.webp`,import.meta.url).href,t=new URL(`cuval_bezi_renk-BlCfY7mH.webp`,import.meta.url).href;export{e as n,t};
